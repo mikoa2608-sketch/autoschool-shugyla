@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Запись — Автошкола Shugyla</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__row">
+    <div class="brand">
+      <div class="brand__logo">S</div>
+      <div class="brand__name">
+        <div class="top">АВТОШКОЛА</div>
+        <div class="main">Shugyla • Алматы</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html#home">Главная</a>
+      <a href="index.html#programs">Обучение</a>
+      <a href="index.html#format">Формат</a>
+      <a href="index.html#about">О нас</a>
+    </nav>
+
+    <a class="btn btn--yellow" href="index.html">На главную</a>
+  </div>
+</header>
+
+<section class="formwrap">
+  <div class="container">
+    <div class="formcard">
+      <h1 class="formtitle">Онлайн-запись</h1>
+      <p class="formhint">Заполните форму — и заявка автоматически отправится в WhatsApp.</p>
+
+      <div class="grid2">
+        <div>
+          <label for="name">Имя</label>
+          <input id="name" type="text" placeholder="Иван Иванович">
+        </div>
+
+        <div>
+          <label for="phone">Телефон</label>
+          <input id="phone" type="tel" placeholder="+7 777 777 77 77">
+        </div>
+      </div>
+
+      <label for="city">Город</label>
+      <input id="city" type="text" value="Алматы" readonly>
+
+      <label for="course">Курс</label>
+      <select id="course">
+        <option value="">Выберите курс</option>
+        <option value="Категория B (МКПП)">Категория B (МКПП)</option>
+        <option value="Категория B (АКПП)">Категория B (АКПП)</option>
+        <option value="Категория A">Категория A</option>
+        <option value="Дополнительная практика">Дополнительная практика</option>
+      </select>
+
+      <div class="grid2">
+        <div>
+          <label for="date">Дата</label>
+          <input id="date" type="date">
+        </div>
+
+        <div>
+          <label for="time">Время</label>
+          <select id="time">
+            <option value="">Выберите время</option>
+            <option>10:00</option>
+            <option>12:00</option>
+            <option>14:00</option>
+            <option>16:00</option>
+            <option>18:00</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="comment">Комментарий (необязательно)</label>
+      <input id="comment" type="text" placeholder="Например: удобнее вечером">
+
+      <div id="error" class="alert alert--error"></div>
+
+      <div class="actions2">
+        <button class="btn btn--yellow" type="button" onclick="sendToWhatsApp()">Отправить в WhatsApp</button>
+        <a class="btn btn--dark" href="index.html">Назад</a>
+      </div>
+
+      <div class="note">* WhatsApp откроется в новой вкладке/приложении с готовым текстом.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__row">
+    <div class="footer__logo">
+      <div class="badge">S</div>
+      <div>Автошкола “Shugyla”</div>
+    </div>
+
+    <div class="footer__center">
+      <div>Улица Толе би, 180Б</div>
+      <div style="opacity:.75; font-size:13px;">Пн–Сб: 9:00–19:00</div>
+      <div style="margin-top:6px; font-weight:900;">+7 (777) 777-77-77</div>
+    </div>
+
+    <div class="footer__right">
+      <a href="#">WhatsApp</a>
+      <a href="#">Instagram</a>
+      <a href="#">2GIS</a>
+    </div>
+  </div>
+
+  <div class="container copy">© 2026 Автошкола «Shugyla». Все права защищены.</div>
+</footer>
+
+<script src="booking.js"></script>
+</body>
+</html>
